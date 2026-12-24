@@ -114,5 +114,11 @@ This repository aims to be a definitive resource for anyone hacking the Sensel M
   other prior work.
 - [**Third Party Archive**](docs/third_party_archive/): small archival copies
   of third-party files that were important to the reverse-engineering work.
+  
+### This Project in Use
+
+Others have begun to use the *Sensel Morph Liberation* project: 
+
+* Adrian Freed, [*Recuperate the Sensel Morph: Pressure Images, Overlays and Games on an Apple-Silicon Mac*](https://www.adrianfreed.com/recuperate-sensel-morph), 10/2026.
 
 ---
